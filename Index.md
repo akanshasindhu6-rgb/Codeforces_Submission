@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Find the Index of the First Occurrence in a String](./LeetCode/find-the-index-of-the-first-occurrence-in-a-string) - *Easy*
 - [Remove Element](./LeetCode/remove-element) - *Easy*
 - [Check if a String Is an Acronym of Words](./LeetCode/check-if-a-string-is-an-acronym-of-words) - *Easy*
 - [Assign Cookies](./LeetCode/assign-cookies) - *Easy*
