@@ -9,7 +9,7 @@
 | **Tags** | Two Pointers, String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algorithm, Boyer–Moore String-Search Algorithm |
 | **Link** | [View Problem](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) |
 | **Runtime** | 0 ms |
-| **Memory** | 9.1 MB |
+| **Memory** | 9.2 MB |
 
 ## Problem Description
 
