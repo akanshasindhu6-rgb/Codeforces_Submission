@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Remove Element](./LeetCode/remove-element) - *Easy*
 - [Check if a String Is an Acronym of Words](./LeetCode/check-if-a-string-is-an-acronym-of-words) - *Easy*
 - [Assign Cookies](./LeetCode/assign-cookies) - *Easy*
 - [Median of Two Sorted Arrays](./LeetCode/Hard/Median%20of%20Two%20Sorted%20Arrays) - *Hard*
