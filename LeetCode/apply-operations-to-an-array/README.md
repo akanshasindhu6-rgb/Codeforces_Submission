@@ -9,7 +9,7 @@
 | **Tags** | Array, Two Pointers, Simulation |
 | **Link** | [View Problem](https://leetcode.com/problems/apply-operations-to-an-array/) |
 | **Runtime** | 0 ms |
-| **Memory** | 13.2 MB |
+| **Memory** | 13.3 MB |
 
 ## Problem Description
 
