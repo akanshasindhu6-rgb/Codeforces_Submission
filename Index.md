@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Uncategorized
+- [Codeforces Problem](./Codeforces/codeforces-problem) - *Unknown*
 - [Minimum Average of Smallest and Largest Elements](./LeetCode/minimum-average-of-smallest-and-largest-elements) - *Easy*
 - [Number of Distinct Averages](./LeetCode/number-of-distinct-averages) - *Easy*
 - [Apply Operations to an Array](./LeetCode/apply-operations-to-an-array) - *Easy*
